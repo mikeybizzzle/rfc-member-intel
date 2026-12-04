@@ -10,7 +10,8 @@ window.LZ_ALLIANCE = {
   "2026-09-29",
   "2026-10-06",
   "2026-10-13",
-  "2026-10-16"
+  "2026-10-16",
+  "2026-12-03"
  ],
  "notes": {
   "2026-09-22": "Estimated weekly backfill",
@@ -18,11 +19,11 @@ window.LZ_ALLIANCE = {
   "2026-10-06": "Estimated weekly backfill",
   "2026-10-13": "Estimated weekly backfill"
  },
- "exported": "2026-10-16T14:35",
+ "exported": "2026-12-04T02:36",
  "members": [
   {
    "name": "Everywhere",
-   "rank": "R2",
+   "rank": "R1",
    "active": true,
    "track": true,
    "history": {
@@ -75,12 +76,22 @@ window.LZ_ALLIANCE = {
      "hero": 45016518,
      "mod": 7713521,
      "troop": 92485400
+    },
+    "2026-12-03": {
+     "hq": 30,
+     "total": 235375220,
+     "kills": 2608935,
+     "structure": 67345854,
+     "tech": 17367097,
+     "hero": 47440150,
+     "mod": 8158759,
+     "troop": 95063360
     }
    }
   },
   {
    "name": "Marantz Man",
-   "rank": "R2",
+   "rank": "R3",
    "active": true,
    "track": true,
    "history": {
@@ -133,6 +144,16 @@ window.LZ_ALLIANCE = {
      "hero": 34486605,
      "mod": 5703754,
      "troop": 82879950
+    },
+    "2026-12-03": {
+     "hq": 28,
+     "total": 202541192,
+     "kills": 62566,
+     "structure": 57360342,
+     "tech": 11273094,
+     "hero": 38362205,
+     "mod": 6684051,
+     "troop": 88861500
     }
    }
   },
@@ -191,13 +212,23 @@ window.LZ_ALLIANCE = {
      "hero": 35576643,
      "mod": 5368338,
      "troop": 93136400
+    },
+    "2026-12-03": {
+     "hq": 30,
+     "total": 194832201,
+     "kills": 383463,
+     "structure": 45857915,
+     "tech": 13787391,
+     "hero": 37267513,
+     "mod": 5672682,
+     "troop": 92246700
     }
    }
   },
   {
    "name": "Fiftycent",
    "rank": "R2",
-   "active": true,
+   "active": false,
    "track": true,
    "history": {
     "2026-09-22": {
@@ -255,7 +286,7 @@ window.LZ_ALLIANCE = {
   {
    "name": "DeMoR29",
    "rank": "R1",
-   "active": true,
+   "active": false,
    "track": true,
    "history": {
     "2026-09-22": {
@@ -313,7 +344,7 @@ window.LZ_ALLIANCE = {
   {
    "name": "---Shopi---",
    "rank": "R1",
-   "active": true,
+   "active": false,
    "track": true,
    "history": {
     "2026-09-22": {
@@ -371,7 +402,7 @@ window.LZ_ALLIANCE = {
   {
    "name": "USM CAFF",
    "rank": "R1",
-   "active": true,
+   "active": false,
    "track": true,
    "history": {
     "2026-09-22": {
@@ -481,6 +512,16 @@ window.LZ_ALLIANCE = {
      "hero": 31893897,
      "mod": 5278854,
      "troop": 87637620
+    },
+    "2026-12-03": {
+     "hq": 29,
+     "total": 188811628,
+     "kills": 149021,
+     "structure": 43243800,
+     "tech": 10890952,
+     "hero": 36443211,
+     "mod": 6147545,
+     "troop": 92086120
     }
    }
   },
@@ -539,13 +580,23 @@ window.LZ_ALLIANCE = {
      "hero": 34808795,
      "mod": 5809230,
      "troop": 88401460
+    },
+    "2026-12-03": {
+     "hq": 30,
+     "total": 201471298,
+     "kills": 415230,
+     "structure": 48510894,
+     "tech": 10726316,
+     "hero": 39292405,
+     "mod": 6606703,
+     "troop": 96334980
     }
    }
   },
   {
    "name": "Lil Late",
    "rank": "R1",
-   "active": true,
+   "active": false,
    "track": true,
    "history": {
     "2026-09-22": {
@@ -603,7 +654,7 @@ window.LZ_ALLIANCE = {
   {
    "name": "Everttton",
    "rank": "R1",
-   "active": true,
+   "active": false,
    "track": true,
    "history": {
     "2026-09-22": {
@@ -661,7 +712,7 @@ window.LZ_ALLIANCE = {
   {
    "name": "CoccinelleBug",
    "rank": "R1",
-   "active": true,
+   "active": false,
    "track": true,
    "history": {
     "2026-09-22": {
@@ -719,7 +770,7 @@ window.LZ_ALLIANCE = {
   {
    "name": "درو دمحم",
    "rank": "R1",
-   "active": true,
+   "active": false,
    "track": true,
    "history": {
     "2026-09-22": {
@@ -777,7 +828,7 @@ window.LZ_ALLIANCE = {
   {
    "name": "BratBoi",
    "rank": "R1",
-   "active": true,
+   "active": false,
    "track": true,
    "history": {
     "2026-09-22": {
@@ -829,6 +880,1554 @@ window.LZ_ALLIANCE = {
      "hero": 48017611,
      "mod": 8484725,
      "troop": 85615180
+    }
+   }
+  },
+  {
+   "name": "DEATHHAWK",
+   "rank": "R5",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 31,
+     "total": 209554656,
+     "kills": 2557162,
+     "structure": 64379833,
+     "tech": 21290017,
+     "hero": 66504802,
+     "mod": 10217224,
+     "troop": 47162780
+    }
+   }
+  },
+  {
+   "name": "mbizzzle",
+   "rank": "R4",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 33,
+     "total": 379105209,
+     "kills": 4461909,
+     "structure": 92958147,
+     "tech": 29602943,
+     "hero": 89004592,
+     "mod": 15389247,
+     "troop": 152150280
+    }
+   }
+  },
+  {
+   "name": "8Narry",
+   "rank": "R4",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 33,
+     "total": 295328118,
+     "kills": 2114829,
+     "structure": 62424483,
+     "tech": 29710423,
+     "hero": 75439505,
+     "mod": 12111147,
+     "troop": 115642560
+    }
+   }
+  },
+  {
+   "name": "Socaa",
+   "rank": "R4",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 31,
+     "total": 249048015,
+     "kills": 2342188,
+     "structure": 71434661,
+     "tech": 20365743,
+     "hero": 60766986,
+     "mod": 9246625,
+     "troop": 87234000
+    }
+   }
+  },
+  {
+   "name": "Kriss de Valnor",
+   "rank": "R4",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 30,
+     "total": 230998593,
+     "kills": 1093437,
+     "structure": 63442651,
+     "tech": 19498999,
+     "hero": 50468647,
+     "mod": 7945596,
+     "troop": 89642700
+    }
+   }
+  },
+  {
+   "name": "GamerKat",
+   "rank": "R4",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 31,
+     "total": 243534928,
+     "kills": 839545,
+     "structure": 60925925,
+     "tech": 18526996,
+     "hero": 53538318,
+     "mod": 7594549,
+     "troop": 102949140
+    }
+   }
+  },
+  {
+   "name": "JungleBOY",
+   "rank": "R4",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 30,
+     "total": 242775910,
+     "kills": 1712292,
+     "structure": 55485913,
+     "tech": 20504410,
+     "hero": 59390518,
+     "mod": 9797149,
+     "troop": 97597920
+    }
+   }
+  },
+  {
+   "name": "Inkanuko",
+   "rank": "R4",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 30,
+     "total": 195478411,
+     "kills": 1563806,
+     "structure": 51038541,
+     "tech": 13020926,
+     "hero": 38005775,
+     "mod": 5901409,
+     "troop": 87511760
+    }
+   }
+  },
+  {
+   "name": "GREYDOG",
+   "rank": "R4",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 31,
+     "total": 257686201,
+     "kills": 752600,
+     "structure": 66409700,
+     "tech": 20837938,
+     "hero": 59782679,
+     "mod": 10310054,
+     "troop": 100345830
+    }
+   }
+  },
+  {
+   "name": "I need 1",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 32,
+     "total": 278086360,
+     "kills": 3558454,
+     "structure": 75417279,
+     "tech": 24800450,
+     "hero": 76265688,
+     "mod": 12285743,
+     "troop": 89317200
+    }
+   }
+  },
+  {
+   "name": "Xela Bear JFC",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 32,
+     "total": 276984115,
+     "kills": 1445289,
+     "structure": 73792144,
+     "tech": 21160644,
+     "hero": 72607425,
+     "mod": 12112422,
+     "troop": 97311480
+    }
+   }
+  },
+  {
+   "name": "Dan Collen",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 31,
+     "total": 251698546,
+     "kills": 1053476,
+     "structure": 70884948,
+     "tech": 17370564,
+     "hero": 44905190,
+     "mod": 8475444,
+     "troop": 110062400
+    }
+   }
+  },
+  {
+   "name": "PAIN HAVOC",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 31,
+     "total": 245266205,
+     "kills": 1484868,
+     "structure": 59446271,
+     "tech": 16575107,
+     "hero": 50353567,
+     "mod": 8611860,
+     "troop": 110279400
+    }
+   }
+  },
+  {
+   "name": "Nickie Boy",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 33,
+     "total": 238371315,
+     "kills": 3240656,
+     "structure": 66900913,
+     "tech": 17892935,
+     "hero": 58227341,
+     "mod": 9630786,
+     "troop": 85719340
+    }
+   }
+  },
+  {
+   "name": "Peck08",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 30,
+     "total": 214147889,
+     "kills": 1038135,
+     "structure": 62289252,
+     "tech": 20939979,
+     "hero": 57385659,
+     "mod": 9057959,
+     "troop": 64475040
+    }
+   }
+  },
+  {
+   "name": "Antonella01",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 32,
+     "total": 208036931,
+     "kills": 968905,
+     "structure": 49461828,
+     "tech": 7542635,
+     "hero": 42512921,
+     "mod": 7449627,
+     "troop": 101069920
+    }
+   }
+  },
+  {
+   "name": "LadyScarlett",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 29,
+     "total": 203058017,
+     "kills": 532602,
+     "structure": 56594082,
+     "tech": 13594317,
+     "hero": 42703281,
+     "mod": 7506687,
+     "troop": 82659650
+    }
+   }
+  },
+  {
+   "name": "Aliexpress",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 30,
+     "total": 169373199,
+     "kills": 143210,
+     "structure": 38662928,
+     "tech": 12552900,
+     "hero": 40330886,
+     "mod": 6854465,
+     "troop": 70972020
+    }
+   }
+  },
+  {
+   "name": "Super T RfC",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 35,
+     "total": 481495750,
+     "kills": 9718652,
+     "structure": 172046541,
+     "tech": 45885324,
+     "hero": 123910178,
+     "mod": 23700947,
+     "troop": 115952760
+    }
+   }
+  },
+  {
+   "name": "0ldH1PPIE",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 30,
+     "total": 254910877,
+     "kills": 878482,
+     "structure": 76824231,
+     "tech": 18401334,
+     "hero": 54320779,
+     "mod": 8925393,
+     "troop": 96439140
+    }
+   }
+  },
+  {
+   "name": "Winning Bear",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 30,
+     "total": 286119652,
+     "kills": 2133052,
+     "structure": 74240908,
+     "tech": 21223575,
+     "hero": 72300002,
+     "mod": 11621547,
+     "troop": 106733620
+    }
+   }
+  },
+  {
+   "name": "itsbatman",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 32,
+     "total": 224963317,
+     "kills": 1818068,
+     "structure": 62550368,
+     "tech": 19888480,
+     "hero": 66558328,
+     "mod": 10323641,
+     "troop": 65642500
+    }
+   }
+  },
+  {
+   "name": "PapaJoes",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 31,
+     "total": 306146465,
+     "kills": 2062634,
+     "structure": 93195858,
+     "tech": 20757897,
+     "hero": 63309015,
+     "mod": 10123935,
+     "troop": 118759760
+    }
+   }
+  },
+  {
+   "name": "Coachardi",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 33,
+     "total": 272753483,
+     "kills": 6642554,
+     "structure": 78911330,
+     "tech": 21220401,
+     "hero": 73812085,
+     "mod": 13385447,
+     "troop": 85424220
+    }
+   }
+  },
+  {
+   "name": "Ikon88",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 30,
+     "total": 244628093,
+     "kills": 581810,
+     "structure": 59307353,
+     "tech": 17844828,
+     "hero": 52620911,
+     "mod": 7223001,
+     "troop": 107632000
+    }
+   }
+  },
+  {
+   "name": "-Nisse-",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 34,
+     "total": 430952524,
+     "kills": 6187818,
+     "structure": 122330946,
+     "tech": 36014467,
+     "hero": 111667774,
+     "mod": 20046497,
+     "troop": 140892840
+    }
+   }
+  },
+  {
+   "name": "DMJJS",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 29,
+     "total": 221127019,
+     "kills": 510863,
+     "structure": 69891625,
+     "tech": 19008900,
+     "hero": 56475860,
+     "mod": 9274854,
+     "troop": 66475780
+    }
+   }
+  },
+  {
+   "name": "Wish1007",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 30,
+     "total": 161172517,
+     "kills": 218576,
+     "structure": 44535754,
+     "tech": 13246077,
+     "hero": 34459212,
+     "mod": 6535294,
+     "troop": 62396180
+    }
+   }
+  },
+  {
+   "name": "Yato13",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 30,
+     "total": 231552285,
+     "kills": 262618,
+     "structure": 54318895,
+     "tech": 16891531,
+     "hero": 54270194,
+     "mod": 8504125,
+     "troop": 97567540
+    }
+   }
+  },
+  {
+   "name": "onlydubs",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 29,
+     "total": 243881565,
+     "kills": 1913250,
+     "structure": 66884702,
+     "tech": 17633868,
+     "hero": 54762924,
+     "mod": 8464731,
+     "troop": 96135340
+    }
+   }
+  },
+  {
+   "name": "AndyStack",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 32,
+     "total": 223963406,
+     "kills": 1063799,
+     "structure": 66638642,
+     "tech": 19242430,
+     "hero": 44216254,
+     "mod": 7465360,
+     "troop": 86400720
+    }
+   }
+  },
+  {
+   "name": "Weldergod2002",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 30,
+     "total": 215719280,
+     "kills": 95631,
+     "structure": 56656176,
+     "tech": 13780649,
+     "hero": 45683712,
+     "mod": 7087303,
+     "troop": 92511440
+    }
+   }
+  },
+  {
+   "name": "Loly loly",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 30,
+     "total": 274514433,
+     "kills": 1232194,
+     "structure": 73182373,
+     "tech": 20298440,
+     "hero": 62319349,
+     "mod": 10479011,
+     "troop": 108235260
+    }
+   }
+  },
+  {
+   "name": "Remon Pharaoh",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 32,
+     "total": 227896103,
+     "kills": 3422791,
+     "structure": 52817483,
+     "tech": 19875908,
+     "hero": 53498576,
+     "mod": 9887096,
+     "troop": 91817040
+    }
+   }
+  },
+  {
+   "name": "CHI-RAQ",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 29,
+     "total": 275011312,
+     "kills": 4749621,
+     "structure": 81808372,
+     "tech": 22394640,
+     "hero": 69914653,
+     "mod": 12596347,
+     "troop": 88297300
+    }
+   }
+  },
+  {
+   "name": "Keluar Didalam",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 30,
+     "total": 206776123,
+     "kills": 1052218,
+     "structure": 53986838,
+     "tech": 14681867,
+     "hero": 42788899,
+     "mod": 7090659,
+     "troop": 88227860
+    }
+   }
+  },
+  {
+   "name": "Richardhrivilla",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 31,
+     "total": 223243571,
+     "kills": 908958,
+     "structure": 47126916,
+     "tech": 15807708,
+     "hero": 48617444,
+     "mod": 7878703,
+     "troop": 103812800
+    }
+   }
+  },
+  {
+   "name": "ASTURCA",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 29,
+     "total": 183828608,
+     "kills": 413703,
+     "structure": 53958108,
+     "tech": 14344721,
+     "hero": 40722248,
+     "mod": 7056131,
+     "troop": 67747400
+    }
+   }
+  },
+  {
+   "name": "Nath Scheker",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 33,
+     "total": 240564341,
+     "kills": 1631255,
+     "structure": 65280343,
+     "tech": 18225532,
+     "hero": 55907782,
+     "mod": 8019124,
+     "troop": 93131560
+    }
+   }
+  },
+  {
+   "name": "grumpy g",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 30,
+     "total": 281431692,
+     "kills": 2100419,
+     "structure": 93040053,
+     "tech": 21488342,
+     "hero": 60823646,
+     "mod": 10877411,
+     "troop": 95202240
+    }
+   }
+  },
+  {
+   "name": "Silvrtung",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 32,
+     "total": 266315482,
+     "kills": 1195889,
+     "structure": 65302927,
+     "tech": 19831829,
+     "hero": 64074622,
+     "mod": 9856024,
+     "troop": 107250080
+    }
+   }
+  },
+  {
+   "name": "bigwalkdawg",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 31,
+     "total": 200754006,
+     "kills": 877868,
+     "structure": 45828636,
+     "tech": 12293908,
+     "hero": 47096948,
+     "mod": 8044454,
+     "troop": 87490060
+    }
+   }
+  },
+  {
+   "name": "GANNICUS ST",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 32,
+     "total": 230724987,
+     "kills": 923710,
+     "structure": 75412091,
+     "tech": 17511069,
+     "hero": 46224454,
+     "mod": 6535073,
+     "troop": 85042300
+    }
+   }
+  },
+  {
+   "name": "Bloodrainas",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 30,
+     "total": 211485927,
+     "kills": 672384,
+     "structure": 52345840,
+     "tech": 17827074,
+     "hero": 46650134,
+     "mod": 7502659,
+     "troop": 87160220
+    }
+   }
+  },
+  {
+   "name": "MyItsi",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 30,
+     "total": 214912151,
+     "kills": 1030406,
+     "structure": 59583107,
+     "tech": 13763850,
+     "hero": 52253283,
+     "mod": 8344871,
+     "troop": 80967040
+    }
+   }
+  },
+  {
+   "name": "Abdulrahman36",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 30,
+     "total": 243666507,
+     "kills": 2086685,
+     "structure": 62978414,
+     "tech": 19587547,
+     "hero": 66597311,
+     "mod": 10459135,
+     "troop": 84044100
+    }
+   }
+  },
+  {
+   "name": "PasDeNom",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 30,
+     "total": 237873612,
+     "kills": 460228,
+     "structure": 73272647,
+     "tech": 18701644,
+     "hero": 44541408,
+     "mod": 7739773,
+     "troop": 93618140
+    }
+   }
+  },
+  {
+   "name": "Kimo0o",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 32,
+     "total": 266817568,
+     "kills": 2251654,
+     "structure": 79563957,
+     "tech": 19754829,
+     "hero": 57542898,
+     "mod": 9619424,
+     "troop": 100336460
+    }
+   }
+  },
+  {
+   "name": "Kebelet PiPiS",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 30,
+     "total": 180039993,
+     "kills": 3617254,
+     "structure": 38317975,
+     "tech": 18002548,
+     "hero": 39974484,
+     "mod": 7325626,
+     "troop": 76419360
+    }
+   }
+  },
+  {
+   "name": "NCTROUBLE01",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 29,
+     "total": 200934600,
+     "kills": 279379,
+     "structure": 48592940,
+     "tech": 12443964,
+     "hero": 46154706,
+     "mod": 7277170,
+     "troop": 86465820
+    }
+   }
+  },
+  {
+   "name": "bradybreizh",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 27,
+     "total": 169258386,
+     "kills": 827276,
+     "structure": 59383229,
+     "tech": 15133743,
+     "hero": 42117449,
+     "mod": 8872425,
+     "troop": 43751540
+    }
+   }
+  },
+  {
+   "name": "Sopello",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 30,
+     "total": 203372799,
+     "kills": 150770,
+     "structure": 47449225,
+     "tech": 13077244,
+     "hero": 40294135,
+     "mod": 7011435,
+     "troop": 95540760
+    }
+   }
+  },
+  {
+   "name": "GUNLAB",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 29,
+     "total": 238294224,
+     "kills": 311667,
+     "structure": 74994995,
+     "tech": 17752577,
+     "hero": 49384041,
+     "mod": 8603031,
+     "troop": 87559580
+    }
+   }
+  },
+  {
+   "name": "Legendary JWA",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 30,
+     "total": 229561135,
+     "kills": 2891712,
+     "structure": 72966297,
+     "tech": 20608042,
+     "hero": 56846680,
+     "mod": 7604476,
+     "troop": 71535640
+    }
+   }
+  },
+  {
+   "name": "Yoyodel",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 30,
+     "total": 224560292,
+     "kills": 654739,
+     "structure": 60855984,
+     "tech": 17168268,
+     "hero": 49589525,
+     "mod": 7620635,
+     "troop": 89325880
+    }
+   }
+  },
+  {
+   "name": "† BabaYaga †",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 32,
+     "total": 216525218,
+     "kills": 1867009,
+     "structure": 59930853,
+     "tech": 18925393,
+     "hero": 52219056,
+     "mod": 8249996,
+     "troop": 77199920
+    }
+   }
+  },
+  {
+   "name": "SirHyC2",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 29,
+     "total": 212321753,
+     "kills": 277778,
+     "structure": 66294509,
+     "tech": 16019619,
+     "hero": 43037703,
+     "mod": 6745022,
+     "troop": 80224900
+    }
+   }
+  },
+  {
+   "name": "Aparicio26",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 29,
+     "total": 191889591,
+     "kills": 693062,
+     "structure": 43053889,
+     "tech": 7865235,
+     "hero": 43771821,
+     "mod": 7217426,
+     "troop": 89981220
+    }
+   }
+  },
+  {
+   "name": "SFighter90",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 30,
+     "total": 223262595,
+     "kills": 1943266,
+     "structure": 63770431,
+     "tech": 18438810,
+     "hero": 56624200,
+     "mod": 9486034,
+     "troop": 74943120
+    }
+   }
+  },
+  {
+   "name": "Aigle dor",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 32,
+     "total": 227587359,
+     "kills": 1781546,
+     "structure": 57031631,
+     "tech": 17024980,
+     "hero": 52108114,
+     "mod": 9327834,
+     "troop": 92094800
+    }
+   }
+  },
+  {
+   "name": "MassiveStroke",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 33,
+     "total": 241193800,
+     "kills": 2225793,
+     "structure": 57607844,
+     "tech": 18939536,
+     "hero": 57109111,
+     "mod": 8329249,
+     "troop": 99208060
+    }
+   }
+  },
+  {
+   "name": "haha86",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 30,
+     "total": 272099969,
+     "kills": 2889230,
+     "structure": 82580880,
+     "tech": 21605543,
+     "hero": 68252650,
+     "mod": 9471356,
+     "troop": 90189540
+    }
+   }
+  },
+  {
+   "name": "Gandoflee",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 30,
+     "total": 191146946,
+     "kills": 945701,
+     "structure": 46360874,
+     "tech": 14711087,
+     "hero": 48343359,
+     "mod": 7459506,
+     "troop": 74272120
+    }
+   }
+  },
+  {
+   "name": "lukkkkke",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 29,
+     "total": 209286875,
+     "kills": 1180540,
+     "structure": 69472048,
+     "tech": 18102783,
+     "hero": 52358238,
+     "mod": 7630326,
+     "troop": 61723480
+    }
+   }
+  },
+  {
+   "name": "Choppy2323",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 33,
+     "total": 271654990,
+     "kills": 3746159,
+     "structure": 77325318,
+     "tech": 21397035,
+     "hero": 62710928,
+     "mod": 8608729,
+     "troop": 101612980
+    }
+   }
+  },
+  {
+   "name": "ADmiRaL",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 30,
+     "total": 208236741,
+     "kills": 1049185,
+     "structure": 44904178,
+     "tech": 15933404,
+     "hero": 42252802,
+     "mod": 6832337,
+     "troop": 98314020
+    }
+   }
+  },
+  {
+   "name": "Aušrytė",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 31,
+     "total": 212360001,
+     "kills": 299468,
+     "structure": 45251379,
+     "tech": 15777204,
+     "hero": 46465352,
+     "mod": 7580626,
+     "troop": 97285440
+    }
+   }
+  },
+  {
+   "name": "Rodolfo Irnhorn",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 31,
+     "total": 219946925,
+     "kills": 674575,
+     "structure": 57716953,
+     "tech": 17452499,
+     "hero": 43363653,
+     "mod": 7218460,
+     "troop": 94195360
+    }
+   }
+  },
+  {
+   "name": "-Arcane-",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 29,
+     "total": 194446263,
+     "kills": 330845,
+     "structure": 40014835,
+     "tech": 14880462,
+     "hero": 46221592,
+     "mod": 6820154,
+     "troop": 86509220
+    }
+   }
+  },
+  {
+   "name": "geewid",
+   "rank": "R3",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 30,
+     "total": 225558729,
+     "kills": 951255,
+     "structure": 62074702,
+     "tech": 20356429,
+     "hero": 61495987,
+     "mod": 10034631,
+     "troop": 71596980
+    }
+   }
+  },
+  {
+   "name": "Azteca Mau",
+   "rank": "R2",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 30,
+     "total": 247194712,
+     "kills": 764756,
+     "structure": 64327767,
+     "tech": 19575151,
+     "hero": 46240683,
+     "mod": 8811511,
+     "troop": 108239600
+    }
+   }
+  },
+  {
+   "name": "JungleLindy",
+   "rank": "R2",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 29,
+     "total": 250501891,
+     "kills": 194465,
+     "structure": 77243249,
+     "tech": 17971416,
+     "hero": 53695417,
+     "mod": 8446729,
+     "troop": 93145080
+    }
+   }
+  },
+  {
+   "name": "AzatheCaPriCorn",
+   "rank": "R2",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 29,
+     "total": 187004965,
+     "kills": 356812,
+     "structure": 60969725,
+     "tech": 15534263,
+     "hero": 43443980,
+     "mod": 5546657,
+     "troop": 61510340
+    }
+   }
+  },
+  {
+   "name": "Starscar",
+   "rank": "R2",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 30,
+     "total": 222761290,
+     "kills": 253175,
+     "structure": 51801673,
+     "tech": 15952720,
+     "hero": 48554536,
+     "mod": 7760761,
+     "troop": 98691600
+    }
+   }
+  },
+  {
+   "name": "VanHailyn",
+   "rank": "R2",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 30,
+     "total": 207490608,
+     "kills": 850835,
+     "structure": 54712427,
+     "tech": 16104237,
+     "hero": 41517807,
+     "mod": 5708737,
+     "troop": 89447400
+    }
+   }
+  },
+  {
+   "name": "Omid01",
+   "rank": "R2",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 31,
+     "total": 220971223,
+     "kills": 1144619,
+     "structure": 55501844,
+     "tech": 17433398,
+     "hero": 44988897,
+     "mod": 7267624,
+     "troop": 95779460
+    }
+   }
+  },
+  {
+   "name": "MrsBossy JFC",
+   "rank": "R2",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 31,
+     "total": 247531410,
+     "kills": 714168,
+     "structure": 63610235,
+     "tech": 18030713,
+     "hero": 61009121,
+     "mod": 8164441,
+     "troop": 96716900
+    }
+   }
+  },
+  {
+   "name": "doesnt exist",
+   "rank": "R1",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 35,
+     "total": 259519004,
+     "kills": 3338071,
+     "structure": 80056339,
+     "tech": 21069198,
+     "hero": 60019121,
+     "mod": 9603986,
+     "troop": 88770360
+    }
+   }
+  },
+  {
+   "name": "Nyabinghi X",
+   "rank": "R1",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 28,
+     "total": 193248590,
+     "kills": 256868,
+     "structure": 57459568,
+     "tech": 13402443,
+     "hero": 37695979,
+     "mod": 5697950,
+     "troop": 78992650
+    }
+   }
+  },
+  {
+   "name": "Troop de Troof",
+   "rank": "R1",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 30,
+     "total": 219706452,
+     "kills": 187812,
+     "structure": 49920685,
+     "tech": 15188600,
+     "hero": 57443121,
+     "mod": 7546066,
+     "troop": 89607980
+    }
+   }
+  },
+  {
+   "name": "Lil2Late",
+   "rank": "R1",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 28,
+     "total": 175501908,
+     "kills": 151342,
+     "structure": 41996271,
+     "tech": 12060490,
+     "hero": 35094836,
+     "mod": 5303351,
+     "troop": 81046960
+    }
+   }
+  },
+  {
+   "name": "Megan333",
+   "rank": "R1",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 30,
+     "total": 167186864,
+     "kills": 562838,
+     "structure": 40887844,
+     "tech": 12662930,
+     "hero": 35574450,
+     "mod": 6121800,
+     "troop": 71939840
+    }
+   }
+  },
+  {
+   "name": "Rs25000",
+   "rank": "R1",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 29,
+     "total": 145385382,
+     "kills": 222163,
+     "structure": 43892358,
+     "tech": 9326184,
+     "hero": 31743695,
+     "mod": 4575845,
+     "troop": 55847300
+    }
+   }
+  },
+  {
+   "name": "Alejandro JFC",
+   "rank": "R1",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 28,
+     "total": 195020051,
+     "kills": 525236,
+     "structure": 56931711,
+     "tech": 12741368,
+     "hero": 47306010,
+     "mod": 7129702,
+     "troop": 70911260
+    }
+   }
+  },
+  {
+   "name": "Chi-RAQ inc",
+   "rank": "R1",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 32,
+     "total": 246118355,
+     "kills": 2478089,
+     "structure": 68895498,
+     "tech": 18616833,
+     "hero": 53884635,
+     "mod": 9202329,
+     "troop": 95519060
+    }
+   }
+  },
+  {
+   "name": "PeachFuzzy",
+   "rank": "R1",
+   "active": true,
+   "track": true,
+   "history": {
+    "2026-12-03": {
+     "hq": 29,
+     "total": 214609208,
+     "kills": 1592855,
+     "structure": 63240123,
+     "tech": 17182743,
+     "hero": 50055906,
+     "mod": 7034676,
+     "troop": 77095760
     }
    }
   }
